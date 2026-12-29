@@ -2,5 +2,4 @@ Figjam notes
 https://www.figma.com/board/aji47weof8vzHLRSu4isBY/Worry-app-notes?node-id=0-1&t=zyPgciRj6TvRNDbX-1
 
 Figma prototype
-https://www.figma.com/board/aji47weof8vzHLRSu4isBY/Worry-app-notes?node-id=0-1&t=zyPgciRj6TvRNDbX-1
-
+https://www.figma.com/design/kcun2osbo2BSdnsuSUDrot/Worry-app-prototype?t=zyPgciRj6TvRNDbX-1
